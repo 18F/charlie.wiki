@@ -15,21 +15,21 @@
   * `cache(...)`
 * [[Dates]]
    * `getNextHoliday(...)`
-* [[HelpMessages|Help messages]]
+* [[Help messages|HelpMessages]]
    * `getHelp()`
    * `registerInteractive(...)`
    * `registerNonInteractive(...)`
    * `type`
 * [[Holidays]]
    * `emojis`
-* [[HomePage|Home page]]
+* [[Home page|HomePage]]
    * `getDidYouKnow(...)`
    * `getInteractive(...)`
    * `refresh(...)`
    * `registerDidYouKnow(...)`
    * `registerInteractive(...)`
    * `registerRefresh(...)`
-* [[OptOut|Opt-out]]
+* [[Opt-out|OptOut]]
    *  `optOut(...)`
 * [[Slack]]
    * `addEmojiReaction(...)`
