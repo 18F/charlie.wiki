@@ -4,7 +4,7 @@
 
 ### Injected into Bolt
 
-* [[Brain]]
+* [[Brain]] - persistent key/value store
    * [`initialize(...)`](Brain#initialize)
    * [`get(...)`](Brain#get)
    * [`set(...)`](Brain#set)
