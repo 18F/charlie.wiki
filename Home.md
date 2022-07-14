@@ -1,1 +1,49 @@
-Welcome to the charlie wiki!
+# Charlie developer documentation
+
+## Internal APIs
+
+### Injected into Bolt
+
+* [[Brain]]
+   * [`initialize(...)`](Brain#initialize)
+   * [`get(...)`](Brain#get)
+   * [`set(...)`](Brain#set)
+
+### Utilities
+
+* Cache
+  * `cache(...)`
+* Dates
+   * `getNextHoliday(...)`
+* Help Messages
+   * `getHelp()`
+   * `registerInteractive(...)`
+   * `registerNonInteractive(...)`
+   * `type`
+* Holidays
+   * `emojis`
+* Home page
+   * `getDidYouKnow(...)`
+   * `getInteractive(...)`
+   * `refresh(...)`
+   * `registerDidYouKnow(...)`
+   * `registerInteractive(...)`
+   * `registerRefresh(...)`
+* Opt Out
+   *  `optOut(...)`
+* Slack
+   * `addEmojiReaction(...)`
+   * `getChannelID(...)`
+   * `getSlackUsers(...)`
+   * `getSlackUsersInConversation(...)`
+   * `postEphemeralMessage(...)`
+   * `postEphemeralResponse(...)`
+   * `postMessage(...)`
+   * `sendDirectMessage(...)`
+   * `setClient(...)`
+* Stats
+   * `incrementStats(...)`
+* Tock
+   * `getCurrent18FTockUsers(...)`
+   * `get18FTockTruants(...)`
+   * `get18FTockSlackUsers(...)`
