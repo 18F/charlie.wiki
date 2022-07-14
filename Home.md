@@ -11,27 +11,27 @@
 
 ### Utilities
 
-* Cache
+* [[Cache]]
   * `cache(...)`
-* Dates
+* [[Dates]]
    * `getNextHoliday(...)`
-* Help Messages
+* [[HelpMessages|Help messages]]
    * `getHelp()`
    * `registerInteractive(...)`
    * `registerNonInteractive(...)`
    * `type`
-* Holidays
+* [[Holidays]]
    * `emojis`
-* Home page
+* [[HomePage|Home page]]
    * `getDidYouKnow(...)`
    * `getInteractive(...)`
    * `refresh(...)`
    * `registerDidYouKnow(...)`
    * `registerInteractive(...)`
    * `registerRefresh(...)`
-* Opt Out
+* [[OptOut|Opt-out]]
    *  `optOut(...)`
-* Slack
+* [[Slack]]
    * `addEmojiReaction(...)`
    * `getChannelID(...)`
    * `getSlackUsers(...)`
@@ -41,9 +41,9 @@
    * `postMessage(...)`
    * `sendDirectMessage(...)`
    * `setClient(...)`
-* Stats
+* [[Stats]]
    * `incrementStats(...)`
-* Tock
+* [[Tock]]
    * `getCurrent18FTockUsers(...)`
    * `get18FTockTruants(...)`
    * `get18FTockSlackUsers(...)`
