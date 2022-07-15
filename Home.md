@@ -11,27 +11,27 @@
 
 ### Utilities
 
-- [[Cache]]
+- [[Cache]] - cache the results of intensive operations
   - [`cache(...)`](Cache#cachestring-key-number-lifetime-function-callback)
-- [[Dates]]
+- [[Dates]] - date helpers
   - [`getNextHoliday(...)`](Dates#getnextholidaystring-timesone--object)
-- [[Help messages|HelpMessages]]
+- [[Help messages|HelpMessages]] - publish messages to Charlie's help responder
   - `getHelp()`
   - `registerInteractive(...)`
   - `registerNonInteractive(...)`
   - `type`
-- [[Holidays]]
+- [[Holidays]] - holiday helpers
   - [`emojis`](Holidays#emojis)
-- [[Home page|HomePage]]
+- [[Home page|HomePage]] - publish information to Charlie's home page
   - `getDidYouKnow(...)`
   - `getInteractive(...)`
   - `refresh(...)`
   - `registerDidYouKnow(...)`
   - `registerInteractive(...)`
   - `registerRefresh(...)`
-- [[Opt-out|OptOut]]
+- [[Opt-out|OptOut]] - allow users to opt out of Charlie responses
   - `optOut(...)`
-- [[Slack]]
+- [[Slack]] - interact with the Slack API more directly
   - `addEmojiReaction(...)`
   - `getChannelID(...)`
   - `getSlackUsers(...)`
@@ -41,9 +41,9 @@
   - `postMessage(...)`
   - `sendDirectMessage(...)`
   - `setClient(...)`
-- [[Stats]]
+- [[Stats]] - store or retrieve statistics on Charlie's usage
   - `incrementStats(...)`
-- [[Tock]]
+- [[Tock]] - interact with the Tock API
   - `getCurrent18FTockUsers(...)`
   - `get18FTockTruants(...)`
   - `get18FTockSlackUsers(...)`
