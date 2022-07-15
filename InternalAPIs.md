@@ -1,4 +1,4 @@
-# Internal APIs
+# Charlie developer documentation > Internal APIs
 
 ## Injected into Bolt
 

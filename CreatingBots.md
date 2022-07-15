@@ -1,3 +1,5 @@
+# Charlie developer documentation > Creating bots
+
 ## Initialization
 
 Charlie's entrypoint is `src/main.js`. When it starts, it goes through the
