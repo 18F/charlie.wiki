@@ -25,3 +25,37 @@ following steps:
    with `.test.js`), and `require()`s them so they are loaded. If the export of
    the loaded module is a function, that function is called with the Bolt app
    as its only argument.
+
+## Creating a new Charlie bot
+
+For a new bot called `awesomobot`, this is the general flow:
+
+1. Create a file at `src/scripts/awesomebot.js`. This module should export a
+   function that takes a Bolt app object as its sole argument. This exported
+   function will be called by Charlie during initialization.
+
+   - The Bolt app object that your bot receives has been augmented with a
+     [`brain`](Brain) property. You can use this brain for persistent storage
+     of key/value pairs.
+
+2. Write the core bot functionality inside the exported function. This is where
+   you can subscribe to Bolt events and create event handlers.
+
+   - There are a host of [utilities](InternalAPIs) that are provided. You can
+     import them into your bot with:
+
+     ```javascript
+     const utils = require("../utils");
+     ```
+
+     You can also reduce how much you import by destructuring to just the
+     utilities that your bot needs:
+
+     ```javascript
+     const {
+       slack: { postMessage },
+     } = require("../utils");
+     ```
+
+3. Write accompanying tests in `src/scripts/awesomebot.test.js`. Use the testing
+   utilities to help with mocking.
