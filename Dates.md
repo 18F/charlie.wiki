@@ -22,5 +22,4 @@ Gets the next holiday after the current date.
   "alsoObservedAs": "common name if different, or undefined",
   "date": "moment object representing the date of the holiday in the requested timezone"
 }
-``
 ```

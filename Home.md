@@ -12,7 +12,7 @@
 ### Utilities
 
 - [[Cache]]
-  - `cache(...)`
+  - [`cache(...)`](Cache#cachestring-key-number-lifetime-function-callback)
 - [[Dates]]
   - [`getNextHoliday(...)`](Dates#getnextholidaystring-timesone--object)
 - [[Help messages|HelpMessages]]

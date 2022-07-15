@@ -6,6 +6,8 @@ for up to a set lifetime. The cache has a _maximum_ lifetime of 20 minutes to
 prevent memory leaks, so any configured caching over 20 minutes will fall back
 to just 20 minutes.
 
+### cache(String key, Number lifetime, Function callback)
+
 | Argument   | Description                                                                                                                                                                              |
 | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `key`      | The key for this cache. Cache keys should be unique for the data being cached.                                                                                                           |
