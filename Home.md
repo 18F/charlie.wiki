@@ -5,9 +5,9 @@
 ### Injected into Bolt
 
 * [[Brain]] - persistent key/value store
-   * [`initialize(...)`](Brain#initialize)
-   * [`get(...)`](Brain#get)
-   * [`set(...)`](Brain#set)
+   * [`initialize(...)`](Brain#initializeobject-config--promise)
+   * [`get(...)`](Brain#getstring-key--json-serializable)
+   * [`set(...)`](Brain#setstring-key-json-serializable-value--promise)
 
 ### Utilities
 
