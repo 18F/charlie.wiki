@@ -16,10 +16,10 @@
 - [[Dates]] - date helpers
   - [`getNextHoliday(...)`](Dates#getnextholidaystring-timesone--object)
 - [[Help messages|HelpMessages]] - publish messages to Charlie's help responder
-  - `getHelp()`
-  - `registerInteractive(...)`
-  - `registerNonInteractive(...)`
-  - `type`
+  - [`getHelp()`](HelpMessages#gethelp)
+  - [`registerInteractive(...)`](HelpMessages#registerinteractivestring-name-string-trigger-string-helptext-bool-directmention)
+  - [`registerNonInteractive(...)`](HelpMessages#registernoninteractivestring-name-string-helptext)
+  - [`type`](HelpMessages#type)
 - [[Holidays]] - holiday helpers
   - [`emojis`](Holidays#emojis)
 - [[Home page|HomePage]] - publish information to Charlie's home page
