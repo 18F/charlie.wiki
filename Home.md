@@ -23,12 +23,12 @@
 - [[Holidays]] - holiday helpers
   - [`emojis`](Holidays#property-emojis)
 - [[Home page|HomePage]] - publish information to Charlie's home page
-  - `getDidYouKnow(...)`
-  - `getInteractive(...)`
-  - `refresh(...)`
-  - `registerDidYouKnow(...)`
-  - `registerInteractive(...)`
-  - `registerRefresh(...)`
+  - [`getDidYouKnow(...)`](HomePage#getdidyouknowstring-userid--slackmessageblock)
+  - [`getInteractive(...)`](HomePage#getinteractivestring-userid--slackmessageblock)
+  - [`refresh(...)`](HomePage#refreshstring-userid-slackclient-client--promise)
+  - [`registerDidYouKnow(...)`](HomePage#registerdidyouknowfunctionltslackmessageblock-callback)
+  - [`registerInteractive(...)`](HomePage#registerinteractivefunctionltslackmessageblock-callback)
+  - [`registerRefresh(...)`](HomePage#registerrefreshfunction-callback)
 - [[Opt-out|OptOut]] - allow users to opt out of Charlie responses
   - [`optOut(...)`](OptOut#function-optoutstring-key-string-name-string-description--object)
   - [`optOutOptions`](OptOut#property-optoutoptions)
