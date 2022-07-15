@@ -45,6 +45,6 @@
 - [[Stats]] - store or retrieve statistics on Charlie's usage
   - [`incrementStats(...)`](Stats#function-incrementstatsstring-name)
 - [[Tock]] - interact with the Tock API
-  - `getCurrent18FTockUsers(...)`
-  - `get18FTockTruants(...)`
-  - `get18FTockSlackUsers(...)`
+  - [`getCurrent18FTockUsers(...)`](Tock#function-getcurrent18ftockusers--promisetockuser)
+  - [`get18FTockTruants(...)`](Tock#function-get18ftocktruantsmoment-now-number-weeksago--promisetockuser)
+  - [`get18FTockSlackUsers(...)`](Tock#function-get18ftockslackusers--promisetockslackuser)
