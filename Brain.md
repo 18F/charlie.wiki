@@ -21,7 +21,7 @@ Map object. The keys of the map come directly from the `key` table, and the
 values are the result of calling `JSON.parse` on the `value` column of the
 table.
 
-## initialize(Object config) : Promise
+## `function` initialize(Object config) : Promise
 
 Initialize the brain. For Charlie scripts, this should never be necessary. But
 the `main.js` script uses this function to connect to the database. This
@@ -37,7 +37,7 @@ used to initialize the database, load the data into memory, and persist changes.
 - A promise that resolves when the database resolves. No errors are handled by
   the brain itself.
 
-## get(String key) : [JSON serializable]
+## `function` get(String key) : [JSON serializable]
 
 Get a value from the brain. Because the brain's contents are stored in memory at
 runtime, this function is synchronous.
@@ -50,7 +50,7 @@ runtime, this function is synchronous.
 
 - The JSON-deserialized value in the brain for the given key, or `undefined`.
 
-## set(String key, [JSON serializable] value) : Promise
+## `function` set(String key, [JSON serializable] value) : Promise
 
 Set a value in the brain. This value will be JSON-serialized and saved to the
 persistent database.

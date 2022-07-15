@@ -16,7 +16,7 @@ those that respond passively, such as Inclusion Bot or Optimistic Tock. The
 `help` bot displays them in separate sections and renders them differently, so
 it's useful to register your bot appropriately.
 
-## getHelp()
+## `function` getHelp()
 
 Gets the collection of bots that have been registered with help messages, split
 up according to what type they registered as.
@@ -64,7 +64,7 @@ up according to what type they registered as.
   ]);
   ```
 
-## registerInteractive(String name, String trigger, String helpText, Bool directMention)
+## `function` registerInteractive(String name, String trigger, String helpText, Bool directMention)
 
 Register an interactive bot with the help utility. This is for bots that are
 triggered directly by user action.
@@ -76,7 +76,7 @@ triggered directly by user action.
 | `helpText`      | A description of what the bot does and/or how to use it. Most of the current bots' help text is lighthearted and descriptive.                                                                            |
 | `directMention` | Whether this bot can only be triggered by @-messaging the bot.<br><br>Default: `false`                                                                                                                   |
 
-## registerNonInteractive(String name, String helpText)
+## `function` registerNonInteractive(String name, String helpText)
 
 Register a noninteractive bot with the help utility. This is for bots that users
 either cannot or usually do not trigger intentionally.
@@ -86,7 +86,7 @@ either cannot or usually do not trigger intentionally.
 | `name`     | The name of the bot.                                                                                                          |
 | `helpText` | A description of what the bot does and/or how to use it. Most of the current bots' help text is lighthearted and descriptive. |
 
-## type
+## `property` type
 
 An object containing the types of messages that the help message utility
 understands. The values are symbols so they are immutable. This is generally

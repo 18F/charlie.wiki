@@ -4,7 +4,7 @@ The dates utility is meant to provide date parsing and formatting functionality.
 It exists primarily as a placeholder for when Moment.js is removed and replaced
 with the Temporal API. For now, it only provides a single method.
 
-## getNextHoliday(String timesone) : Object
+## `function` getNextHoliday(String timesone) : Object
 
 Gets the next holiday after the current date.
 
