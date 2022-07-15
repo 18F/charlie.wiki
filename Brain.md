@@ -18,7 +18,7 @@ PostgreSQL service. The table is called `brain` and has two columns: `key` and
 it is created. Then, also at startup, the contents of the `brain` table are
 loaded into memory and made available through the "brain" object as a Javascript
 Map object. The keys of the map come directly from the `key` table, and the
-values are the result of calling `JSON.parse` on the `value` column of the 
+values are the result of calling `JSON.parse` on the `value` column of the
 table.
 
 ## initialize(Object config) : Promise

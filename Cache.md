@@ -12,6 +12,11 @@ to just 20 minutes.
 | `lifetime` | How long to cache the results, in minutes. The maximum is 20 minutes.                                                                                                                    |
 | `callback` | The function to call if there are no cached results, or the results are older than the specified lifetime. The callback should return a promise that resolves to the value to be cached. |
 
+**Returns**
+
+- A promise that resolves to the cached value if the cache is fresh, or resolves
+  to the value from the callback if the cache is stale.
+
 ### Examples:
 
 In this example, if it has been less than 10 minutes since the callback was
