@@ -30,7 +30,8 @@
   - `registerInteractive(...)`
   - `registerRefresh(...)`
 - [[Opt-out|OptOut]] - allow users to opt out of Charlie responses
-  - `optOut(...)`
+  - [`optOut(...)`](OptOut#function-optoutstring-key-string-name-string-description--object)
+  - [`optOutOptions`](OptOut#property-optoutoptions)
 - [[Slack]] - interact with the Slack API more directly
   - `addEmojiReaction(...)`
   - `getChannelID(...)`
