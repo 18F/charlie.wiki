@@ -33,15 +33,15 @@
   - [`optOut(...)`](OptOut#function-optoutstring-key-string-name-string-description--object)
   - [`optOutOptions`](OptOut#property-optoutoptions)
 - [[Slack]] - interact with the Slack API more directly
-  - `addEmojiReaction(...)`
-  - `getChannelID(...)`
-  - `getSlackUsers(...)`
-  - `getSlackUsersInConversation(...)`
-  - `postEphemeralMessage(...)`
-  - `postEphemeralResponse(...)`
-  - `postMessage(...)`
-  - `sendDirectMessage(...)`
-  - `setClient(...)`
+  - [`addEmojiReaction(...)`](Slack#function-addemojireactionslackmessage-msg-string-reaction--promise)
+  - [`getChannelID(...)`](Slack#function-getchannelidstring-channelname--slacktoken-string--options---promiseltstring)
+  - [`getSlackUsers(...)`](Slack#function-getslackusers-slacktoken-string--options--promiseslackuser)
+  - [`getSlackUsersInConversation(...)`](Slack#function-getslackusersinconversation-client-slackclient-event--channel-string--options--promiseslackuser)
+  - [`postEphemeralMessage(...)`](Slack#function-postephemeralmessagemessage-msg--slacktoken-string--options--promise)
+  - [`postEphemeralResponse(...)`](Slack#function-postephemeralresponseslackmessage-tomsg-message-msg--slacktoken-string--options--promise)
+  - [`postMessage(...)`](Slack#function-postmessagemessage-message--slacktoken-string--options--promise)
+  - [`sendDirectMessage(...)`](Slack#function-senddirectmessagestringstring-to-message-message--slacktoken-string--options--promise)
+  - [`setClient(...)`](Slack#function-setclientslackclient-client)
 - [[Stats]] - store or retrieve statistics on Charlie's usage
   - [`incrementStats(...)`](Stats#function-incrementstatsstring-name)
 - [[Tock]] - interact with the Tock API
