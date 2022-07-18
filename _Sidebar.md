@@ -12,3 +12,4 @@
   - [[Stats]]
   - [[Tock APIs|Tock]]
 - [[Testing]]
+- [[Deploying]]
