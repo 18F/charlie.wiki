@@ -1,4 +1,4 @@
-# Charlie developer documentation > Slack
+# Charlie developer documentation > Testing
 
 Charlie has pretty extensive unit-ish tests. These tests are built with
 [Jest](https://jestjs.io/) as a test runner as well as all of its built-in
