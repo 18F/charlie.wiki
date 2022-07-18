@@ -1,4 +1,4 @@
-* [[Home Page|Home]]
+* [[Charlie developer documentation|Home]]
 * [[Creating bots|CreatingBots]]
 * [[Internal APIs|InternalAPIs]]
   * [[Brain]]
