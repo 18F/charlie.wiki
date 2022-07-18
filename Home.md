@@ -1,4 +1,4 @@
-# Charlie developer documentation
+# <img src="charlie.png" height="64" valign="middle"> Charlie developer documentation
 
 Charlie is built using Slack's [Bolt](https://slack.dev/bolt-js/) SDK for
 Node.js. The app starts by configuring a Bolt "App," attaching a [[brain]] to
