@@ -106,7 +106,7 @@ expect(say).toHaveBeenCalledWith("YOU ARE AWESOME!");
    not use the "legacy fake timers."
 
 3. If a bot does any initialization outside of the main export, use the
-   [jest.isolateModules()](https://jestjs.io/docs/jest-object#jestisolatemodulesfn)
+   [jest.resetModules()](https://jestjs.io/docs/jest-object#jestresetmodules)
    utility to reload the module so you can test and control initialization
    behavior.
 
