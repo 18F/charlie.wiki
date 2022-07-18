@@ -11,9 +11,3 @@
   * [[Slack APIs|Slack]]
   * [[Stats]]
   * [[Tock APIs|Tock]]
-
-# H1
-
-## H2
-
-### H3
