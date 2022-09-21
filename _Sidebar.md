@@ -11,5 +11,6 @@
   - [[Slack APIs|Slack]]
   - [[Stats]]
   - [[Tock APIs|Tock]]
+- [[Updating Q-Expander|QexEdit]]
 - [[Testing]]
 - [[Deploying]]
