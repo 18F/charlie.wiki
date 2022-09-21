@@ -1,18 +1,20 @@
+# Updating the Q Expander
+
 ![image](https://user-images.githubusercontent.com/2601974/191292157-868ea0d8-7afe-4a7b-b543-4560792d9979.png)
 
-# Introduction 
+## Introduction 
 
 The Q-Expander is a bot that will explain what each letter of a GSA organization code is. By iterating over each letter and looking up what it represents, it can tell you what department and office any employee of GSA is located in.
 
 (Why the Q? Codes within TTS all start with Q, and the bot started with that. Eventually a list was found with every organization within the GSA and it was added.)
 
-# About the Org Code List
+## About the Org Code List
 
 The list of org codes that GSA has is published on [GSA's D2D](https://d2d.gsa.gov/), a "a data analytics portal that is used to share business insights, including visualizations, reports and datasets." Every month they upload a new copy of the GSA org codes as an Excel spreadsheet on the same page. Presently there seems to be no way to easily automate taking data from this page into Charlie.
 
 ([@geekygirlsarah](https://github.com/geekygirlsarah) has reached out to the person that publishes it but has not heard back yet.)
 
-# Process to Update the Bot
+## Process to Update the Bot
 
 1. Head to https://d2d.gsa.gov/dataset/gsa-organization 
 1. If you haven't made an account, do that. Otherwise, login.
