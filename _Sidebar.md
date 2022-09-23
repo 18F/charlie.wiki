@@ -1,6 +1,6 @@
 - [[Charlie developer documentation|Home]]
   - [[Environment variables|EnvironmentVariables]]
-  - [[OAuth events and scopes|OAuthEventsAndScopes.md]]
+  - [[OAuth events and scopes|OAuthEventsAndScopes]]
 - [[Creating bots|CreatingBots]]
 - [[Internal APIs|InternalAPIs]]
   - [[Brain]]
