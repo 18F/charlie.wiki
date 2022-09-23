@@ -81,3 +81,8 @@ documentation.
 
 Charlie has a bunch of utilities to help make bots and scripts easier to author.
 See the [[Internal APIs|InternalAPIs]] documentation for more information.
+
+## Security
+
+For documentation about the secure software development practices used for
+Charlie, please see the [[NIST 800-218|NIST-800-218]] documentation.
