@@ -12,6 +12,7 @@
 - [[Cache]] - cache the results of intensive operations
   - [`cache(...)`](Cache#function-cachestring-key-number-lifetime-function-callback)
 - [[Dates]] - date helpers
+  - [`getNextElectionDay(...)`](Dates#function-getnextelectionday--object)
   - [`getNextHoliday(...)`](Dates#function-getnextholidaystring-timesone--object)
 - [[Help messages|HelpMessages]] - publish messages to Charlie's help responder
   - [`getHelp()`](HelpMessages#function-gethelp)
