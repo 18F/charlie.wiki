@@ -4,6 +4,19 @@ The dates utility is meant to provide date parsing and formatting functionality.
 It exists primarily as a placeholder for when Moment.js is removed and replaced
 with the Temporal API. For now, it only provides a single method.
 
+## `function` getCurrentWorkWeek() : [Date]
+
+Gets a list of dates in the current work week, based on the current datetime.
+Holidays and weekends are excluded. The first item in the list is the first
+working day of the week and the last item in the list is the last working day
+of the week.
+
+**Returns**
+
+An array of [Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date)
+objects representing each working day of the current week, in chronological
+order.
+
 ## `function` getNextElectionDay() : Object
 
 Gets the next federal Election Day date from the current date. Federal Election
