@@ -30,22 +30,22 @@ will filter those out.
   ];
   ```
 
-## `function` get18FTockTruants(Moment now, Number weeksAgo) : Promise<[TockUser]>
+## `function` get18FUsersWhoHaveNotTocked(Moment now, Number weeksAgo) : Promise<[TockUser]>
 
-Gets a list of all current 18F Tock users who are truant for the specified pay
+Gets a list of all current 18F Tock users who have not recorded their time in Tock for the specified pay
 period, relative to a given "now."
 
 | Argument   | Description                                                                                                                                                                                                                         |
 | ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `now`      | A [Moment](https://momentjs.com/) object representing the "now" from which to calculate truancy.                                                                                                                                    |
-| `weeksAgo` | How many weeks before "now" to go back for determining truancy. Can be zero for the current workweek or negative for future ones, but going into the future doesn't make sense because everyone will be truant.<br><br>Default: `1` |
+| `now`      | A [Moment](https://momentjs.com/) object representing the "now" from which to calculate the first day of the reporting period.                                                                                                                                    |
+| `weeksAgo` | How many weeks before "now" to go back in time. Can be zero for the current workweek or negative for future ones, but going into the future doesn't make sense because it'll report everyone.<br><br>Default: `1` |
 
 This function will find the users who have not submitted a Tock timesheet for
 workweek containing "now" minus however many weeks you want to go back. For
 example:
 
 ```javascript
-get18FTockTruants(<2022-07-13>, 2);
+get18FUsersWhoHaveNotTocked(<2022-07-13>, 2);
 ```
 
 This would find Tock users who have not yet submitted a Tock timecard for the
