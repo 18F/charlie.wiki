@@ -78,8 +78,24 @@ with:
 cf target -o gsa-18f-hubot -s dev
 ```
 
-Finally, to deploy your development branch on cloud.gov, which makes it
-available to test on `GSA TTS Testing` Slack, execute this command:
+Next, create the database that Charlie needs. This database is destroyed
+nightly to reduce unnecessary operating costs, so if you are deploying
+for the first time in a day, you'll need to create it.
+
+```bash
+cf create-service aws-rds micro-psql charlie-brain
+```
+
+Wait until the database is created before proceeding. You can check the
+status of the service creation with:
+
+```bash
+cf service charlie-brain | grep "  status:"
+```
+
+When it is finished, the status will be `create succeeded`. Finally, to
+deploy your development branch on cloud.gov, which makes it available to
+test on `GSA TTS Testing` Slack, execute this command:
 
 ```bsh
 cf push --vars-file ./dev.yml
