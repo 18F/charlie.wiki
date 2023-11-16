@@ -21,7 +21,7 @@ The list of org codes that GSA has is published on [GSA's D2D](https://d2d.gsa.g
 1. Download the spreadsheet at the bottom of the page.
 1. Upload the spreadsheet to your Google Drive (or open Excel if you happen to have it).
 1. Don't forget to branch off of `main` to start your work!
-1. Highlight all of the cells, press Cmd+C/Ctrl+C, and paste into Visual Studio Code.
+1. Highlight the two relevant columns of the spreadsheet, which should be labeled like `Department ID` and `Department Description`. Press Cmd+C/Ctrl+C, and paste into Visual Studio Code.
 1. In VS Code, press Cmd+F/Ctrl+F to bring up the find box. Click on the `.*` icon to enable RegEx search mode, and click the arrow that's pointing right to expand the box to include the Replace box.
 1. Search for `\t` and replace with `,"`, then click the Replace All button. (This replaces all tabs with a comma and quote.)
 1. Search for `$` and replace with `"`, then click the Replace All button. (This finds the end of every line and adds in a quote.)
