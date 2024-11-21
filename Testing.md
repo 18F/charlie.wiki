@@ -5,7 +5,7 @@ Charlie has pretty extensive unit-ish tests. These tests are built with
 expectations and mocking functionality.
 
 In addition to Jest and everything it has built-in, Charlie has some testing
-utilities of its own. For starters, [axios](https://axios-http.com/), the brain,
+utilities of its own. For starters, global `fetch`, the brain,
 and all of the [[internal APIs||InternalAPIs]] are mocked. To use mocked
 utilities in your tests, just require them before requiring the module to be
 tested:
@@ -13,7 +13,6 @@ tested:
 ```javascript
 // Imported a mocked brain to use for testing.
 const {
-  axios,
   brain,
   utils: { slack, tock },
 } = require("../test");
